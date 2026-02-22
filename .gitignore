@@ -1,0 +1,30 @@
+# Dependency directories
+node_modules/
+frontend/node_modules/
+backend/venv/
+
+# Environment variables
+.env
+frontend/.env.local
+backend/.env
+
+# Local databases and persistence
+*.db
+portfolio.db
+chroma_data/
+frontend/chroma_data/
+backend/chroma_data/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Next.js build output
+frontend/.next/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Docker
+postgres_data/
